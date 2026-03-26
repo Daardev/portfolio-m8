@@ -1,0 +1,89 @@
+[
+  {
+    "id": "fe480fe3-b39e-4b78-b07b-7525329acec3",
+    "fecha": "2026-03-16T02:45:29.954Z",
+    "items": [
+      {
+        "id": "1",
+        "nombre": "Polera Braderhud negra",
+        "precioUnitario": 20990,
+        "cantidad": 1,
+        "subtotal": 20990
+      }
+    ],
+    "subtotal": 20990,
+    "iva": 3988,
+    "total": 24978
+  },
+  {
+    "id": "a73eaa2d-5777-4fb7-b16e-5d3f2876527a",
+    "fecha": "2026-03-16T02:45:50.733Z",
+    "items": [
+      {
+        "id": "3",
+        "nombre": "Polera Braderhud blanca",
+        "precioUnitario": 17990,
+        "cantidad": 1,
+        "subtotal": 17990
+      }
+    ],
+    "subtotal": 17990,
+    "iva": 3418,
+    "total": 21408
+  },
+  {
+    "id": "2c057a7d-6aac-4b51-a30f-c16201a55902",
+    "fecha": "2026-03-16T02:48:03.830Z",
+    "items": [
+      {
+        "id": "4",
+        "nombre": "Polera Braderhud cafe",
+        "precioUnitario": 17990,
+        "cantidad": 1,
+        "subtotal": 17990
+      }
+    ],
+    "subtotal": 17990,
+    "iva": 3418,
+    "total": 21408
+  },
+  {
+    "id": "aca22667-5dc6-4478-b63e-151627c382ff",
+    "fecha": "2026-03-16T04:09:38.646Z",
+    "items": [
+      {
+        "id": "4",
+        "nombre": "Polera Braderhud cafe",
+        "precioUnitario": 17990,
+        "cantidad": 1,
+        "subtotal": 17990
+      },
+      {
+        "id": "3",
+        "nombre": "Polera Braderhud blanca",
+        "precioUnitario": 17990,
+        "cantidad": 1,
+        "subtotal": 17990
+      }
+    ],
+    "subtotal": 35980,
+    "iva": 6836,
+    "total": 42816
+  },
+  {
+    "id": "72c3e727-ec88-4134-9246-e919e995388d",
+    "fecha": "2026-03-16T05:16:35.436Z",
+    "items": [
+      {
+        "id": "1",
+        "nombre": "Polera Braderhud negra",
+        "precioUnitario": 20990,
+        "cantidad": 1,
+        "subtotal": 20990
+      }
+    ],
+    "subtotal": 20990,
+    "iva": 3988,
+    "total": 24978
+  }
+]

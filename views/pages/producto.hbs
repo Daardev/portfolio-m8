@@ -1,0 +1,99 @@
+<main class="container py-4 py-lg-5">
+  <section class="detalle-producto-card">
+    <div class="row g-4 g-xl-5">
+      <div class="col-12 col-lg-6">
+        <div id="productCarousel" class="carousel slide rounded-4 overflow-hidden detalle-main-carousel">
+          <div class="carousel-inner" id="detalle-carousel-inner">
+            <div class="carousel-item active">
+              <div class="d-flex align-items-center justify-content-center">
+                <img class="img-fluid m-3" src="/img/6.png" alt="Producto">
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+        <div class="detalle-indicadores mt-3" id="detalle-indicadores"></div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="detalle-panel">
+          <div class="d-flex justify-content-between align-items-start gap-3 mb-2">
+            <h1 class="detalle-title mb-0" id="detalle-nombre">Producto</h1>
+            <p class="detalle-precio mb-0" id="detalle-precio">$0</p>
+          </div>
+
+          <div class="detalle-rating mb-3">
+            <span class="estrellas">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </span>
+            <small>4.8 (128 resenas)</small>
+          </div>
+
+          <p class="detalle-desc-corta mb-3" id="detalle-descripcion">Sin descripcion disponible.</p>
+          <p class="detalle-stock mb-4">Disponibilidad: <span id="detalle-stock">En stock</span></p>
+
+          <div class="detalle-opciones mb-4">
+            <p class="detalle-label mb-2">Color</p>
+            <div class="d-flex gap-2">
+              <span class="swatch swatch-1" aria-hidden="true"></span>
+              <span class="swatch swatch-2" aria-hidden="true"></span>
+              <span class="swatch swatch-3" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="detalle-opciones mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <p class="detalle-label mb-0">Talla</p>
+              <small class="detalle-guide">Guia de tallas</small>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <button class="btn-talla active" type="button">S</button>
+              <button class="btn-talla" type="button">M</button>
+              <button class="btn-talla" type="button">L</button>
+              <button class="btn-talla" type="button">XL</button>
+            </div>
+          </div>
+
+          <div class="d-grid gap-2">
+            <button type="button" class="btn-primario" id="btn-agregar-detalle" data-producto-id="{{productId}}">
+              <i class="fa-solid fa-cart-plus me-2"></i>Agregar al carrito
+            </button>
+            <button type="button" class="btn-secundario" id="btn-comprar-desde-detalle">Comprar ahora</button>
+          </div>
+
+          <div class="detalle-beneficios mt-4">
+            <div><i class="fa-solid fa-truck-fast me-2"></i>Despacho rapido</div>
+            <div><i class="fa-solid fa-rotate-left me-2"></i>Cambios faciles</div>
+            <div><i class="fa-solid fa-award me-2"></i>Calidad premium</div>
+            <div><i class="fa-solid fa-shield-heart me-2"></i>Compra segura</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detalle-info mt-4 mt-lg-5">
+    <div class="row g-4">
+      <div class="col-12 col-lg-8">
+        <h2 class="detalle-subtitulo">Descripcion</h2>
+        <p class="detalle-larga" id="detalle-descripcion-larga">Sin informacion disponible.</p>
+      </div>
+      <div class="col-12 col-lg-4">
+        <aside class="detalle-cuidados">
+          <h3>Materiales y cuidados</h3>
+          <p><strong>Exterior:</strong> 100% algodon peinado premium.</p>
+          <p><strong>Interior:</strong> Tejido suave respirable de alto confort.</p>
+          <p><strong>Cuidado:</strong> Lavar con agua fria y secar a la sombra.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>

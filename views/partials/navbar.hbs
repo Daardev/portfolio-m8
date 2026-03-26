@@ -1,0 +1,51 @@
+<nav class="navbar navbar-dark navbar-expand-lg top-0 start-0 w-100 rounded-3 justify-content-between brader-navbar">
+  <a href="/">
+    <img class="img-fluid w-25 w-md-25 w-lg-20" src="/img/logoblanco.png" alt="BraderHud" />
+  </a>
+  <button class="navbar-toggler border border-white" type="button" data-bs-toggle="offcanvas"
+    data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="navbarOffcanvasLg" aria-labelledby="navbarOffcanvasLgLabel">
+    <img class="d-lg-none w-50 p-3" src="/img/logoblanco.png" alt="BraderHud">
+    <div class="d-lg-flex align-items-lg-center justify-content-lg-between w-100 p-3 p-lg-0">
+      <ul class="navbar-nav mb-2 mb-lg-0 nav-main-links">
+        <li class="nav-item">
+          <a class="nav-link {{#if isHome}}active{{/if}} text-white fw-bold" aria-current="page" href="/">
+            Inicio
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link {{#if isTienda}}active{{/if}} text-white fw-bold" href="/tienda">
+            Productos
+          </a>
+        </li>
+      </ul>
+
+      <ul class="navbar-nav mb-0 nav-actions">
+        <li class="nav-item">
+          <a class="btn btn-link nav-link text-white position-relative nav-cart-btn" href="/carrito" aria-label="Ir al carrito">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="contador" class="badge bg-danger position-absolute top-0 start-100 translate-middle">
+              0
+            </span>
+          </a>
+        </li>
+        <li class="nav-item" id="btn-login">
+          <a class="btn btn-primary nav-login-btn" href="/login">
+            <i class="fa-solid fa-right-to-bracket"></i> Login
+          </a>
+        </li>
+        <li class="nav-item dropdown" id="btn-perfil" style="display: none;">
+          <button class="btn btn-link nav-link text-white dropdown-toggle nav-profile-btn" data-bs-toggle="dropdown">
+            <i class="fa-solid fa-user"></i> Usuario
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#" onclick="cerrarSesion()"><i class="fa-solid fa-right-from-bracket"></i>
+                Cerrar sesion</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

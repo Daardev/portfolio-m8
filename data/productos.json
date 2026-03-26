@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "nombre": "Polera Braderhud negra",
+    "precio": 20990,
+    "img": "assets/img/6.png",
+    "galeria": [
+      "assets/img/6.png",
+      "assets/img/5.png",
+      "assets/img/7.png",
+      "assets/img/d2.png"
+    ],
+    "descripcion": "Estilo urbano esencial con caida perfecta para ti.",
+    "descripcionLarga": "Polera oversize negra de la linea premium Braderhud, creada para entregar un look urbano limpio y versatil durante todo el dia. Su tejido de alto gramaje mantiene la forma incluso tras varios lavados, mientras el calce relajado permite combinarla con jeans, joggers o pantalones cargo sin perder estructura. Es una prenda base para armar outfits streetwear con personalidad y comodidad real.",
+    "stock": 6
+  },
+  {
+    "id": "2",
+    "nombre": "Polera Braderhud azul",
+    "precio": 15990,
+    "img": "assets/img/7.png",
+    "galeria": [
+      "assets/img/7.png",
+      "assets/img/6.png",
+      "assets/img/5.png",
+      "assets/img/d2.png"
+    ],
+    "descripcion": "Tono profundo con look relajado, moderno y streetwear.",
+    "descripcionLarga": "La polera azul Braderhud destaca por su tono intenso y acabado suave, ideal para elevar un outfit casual con identidad propia. Esta pieza combina costuras reforzadas, cuello resistente y un ajuste oversize que aporta movimiento natural en hombros y torso. Funciona perfecto para uso diario, sesiones creativas o salidas nocturnas, conservando estilo y confort en cada uso.",
+    "stock": 10
+  },
+  {
+    "id": "3",
+    "nombre": "Polera Braderhud blanca",
+    "precio": 17990,
+    "img": "assets/img/5.png",
+    "galeria": [
+      "assets/img/5.png",
+      "assets/img/6.png",
+      "assets/img/7.png",
+      "assets/img/d2.png"
+    ],
+    "descripcion": "Versatil, minimalista y ideal para cualquier outfit.",
+    "descripcionLarga": "Disenada para quienes prefieren una estetica minimalista, esta polera blanca ofrece una base impecable para cualquier combinacion urbana. Su tela respirable, junto con una silueta amplia y costuras limpias, entrega frescura y libertad de movimiento en climas calidos o templados. Es una prenda esencial para looks monocromaticos o contrastes mas audaces, siempre manteniendo una imagen premium.",
+    "stock": 5
+  },
+  {
+    "id": "4",
+    "nombre": "Polera Braderhud cafe",
+    "precio": 17990,
+    "img": "assets/img/d2.png",
+    "galeria": [
+      "assets/img/d2.png",
+      "assets/img/6.png",
+      "assets/img/7.png",
+      "assets/img/5.png"
+    ],
+    "descripcion": "Color calido con estetica streetwear y costuras reforzadas.",
+    "descripcionLarga": "La polera cafe de Braderhud aporta un tono calido y sofisticado al streetwear contemporaneo. Fue confeccionada para ofrecer durabilidad, con costuras estrategicas y un tejido firme que evita deformaciones. Su caida oversize da presencia visual sin perder comodidad, por lo que se adapta tanto a combinaciones neutras como a capas con chaquetas livianas o accesorios urbanos.",
+    "stock": 4
+  }
+]

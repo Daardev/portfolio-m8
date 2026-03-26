@@ -1,0 +1,56 @@
+﻿<main class="container py-4 py-lg-5">
+  <section class="detalle-producto-card login-card mx-auto">
+    <div class="text-center mb-4">
+      <h1 class="detalle-title mb-3">Acceso a tu cuenta</h1>
+      <p class="detalle-desc-corta mb-0">Inicia sesion o crea tu cuenta para administrar tu carrito protegido con JWT.</p>
+    </div>
+
+    <div class="d-flex flex-column flex-sm-row gap-2 mb-4" id="auth-buttons">
+      <button type="button" class="btn btn-outline-primary w-100" id="btn-mostrar-login"
+        onclick="mostrarFormulario('login')">
+        Iniciar sesion
+      </button>
+      <button type="button" class="btn btn-outline-primary w-100" id="btn-mostrar-registro"
+        onclick="mostrarFormulario('registro')">
+        Crear cuenta
+      </button>
+    </div>
+
+    <div id="form-login-container">
+      <form id="form-login" onsubmit="manejarSubmitLogin(event)">
+        <div class="mb-3">
+          <label for="login-usuario" class="form-label">Usuario o email</label>
+          <input type="text" class="form-control" id="login-usuario" placeholder="Ingresa tu usuario o email" required>
+        </div>
+        <div class="mb-3">
+          <label for="login-password" class="form-label">Contrasena</label>
+          <input type="password" class="form-control" id="login-password" placeholder="Ingresa tu contrasena" required>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Iniciar sesion</button>
+      </form>
+    </div>
+
+    <div id="form-registro-container" style="display: none;">
+      <form id="form-registro" onsubmit="registrarUsuario(event)">
+        <div class="mb-3">
+          <label for="registro-usuario" class="form-label">Usuario</label>
+          <input type="text" class="form-control" id="registro-usuario" placeholder="Elige un nombre de usuario" required>
+        </div>
+        <div class="mb-3">
+          <label for="registro-email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="registro-email" placeholder="Ingresa tu email" required>
+        </div>
+        <div class="mb-3">
+          <label for="registro-password" class="form-label">Contrasena</label>
+          <input type="password" class="form-control" id="registro-password" placeholder="Crea una contrasena" required>
+        </div>
+        <div class="mb-3">
+          <label for="registro-confirm-password" class="form-label">Confirmar contrasena</label>
+          <input type="password" class="form-control" id="registro-confirm-password" placeholder="Confirma tu contrasena" required>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Crear cuenta</button>
+      </form>
+    </div>
+  </section>
+</main>
+
